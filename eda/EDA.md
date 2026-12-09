@@ -63,15 +63,15 @@ Choice rule: independent puzzles with a limit of about 10¹² that improved in t
 | Puzzle | Family | Lower bound | Public at 1:00 pm | Why |
 |---|---|---|---|---|
 | scored_0412 | independent, about 10¹² | 30 | 162 | improved 163 → 162 today |
-| scored_0322 | independent, about 10¹² | 30 | 163 | improved to 161 at 06:08 UTC |
-| scored_0232 | independent, about 10¹² | 28 | 150 | improved to 149 at 06:08 UTC |
+| scored_0322 | independent, about 10¹² | 30 | 161 | improved 163 → 161 today |
+| scored_0232 | independent, about 10¹² | 28 | 149 | improved 150 → 149 today |
 | scored_0836 | independent, about 10¹² | 32 | 172 | improved 173 → 172 today |
 | scored_0387 | tiny-like (limit 260,038) | 8 | 23 | small enough for exhaustive search to prove the optimum |
 
 My first choice was different: the puzzles where our solver did worst compared with similar ones (scored_0714, scored_0185, scored_0140). Comparing with the public notebooks showed that this rule only measured our solver's weaknesses. The public programs for those puzzles are already 135, 125 and 148, so I dropped them.
 
 ## 6. Hand-in table (to be filled during the exam)
-- "Public at 1:00 pm" is the shortest length among the three notebooks last run before 06:00 UTC (1:00 pm local).
+- "Public at 1:00 pm" is goodpjw2008's 124,932 frontier. R0, posted at 1:00 pm, is 124,932, so that version was already public then. Its latest run is stamped 06:08 UTC.
 - "Start" is the shortest length in any notebook, including goodpjw2008's run at 06:08 UTC.
 - "Expected" means an independent puzzle with a limit of about 10¹².
 
@@ -81,8 +81,8 @@ My first choice was different: the puzzles where our solver did worst compared w
 | scored_0098 | expected | 175 | 32 | 175 | TBD | |
 | scored_0108 | expected | 173 | 32 | 173 | TBD | |
 | scored_0154 | random (shared) | 145 | 30 | 145 | TBD | |
-| scored_0234 | expected, improved today | 173 | 32 | 171 | TBD | |
-| scored_0248 | expected, improved today | 162 | 31 | 162 | TBD | |
+| scored_0234 | expected (improved publicly today) | 171 | 32 | 171 | TBD | |
+| scored_0248 | expected (improved publicly today) | 162 | 31 | 162 | TBD | |
 | scored_0260 | random (multiplicative) | 81 | 32 | 81 | TBD | |
 | scored_0261 | expected | 159 | 30 | 159 | TBD | |
 | scored_0315 | random (15-digit independent) | 209 | 32 | 209 | TBD | |
@@ -98,7 +98,7 @@ My first choice was different: the puzzles where our solver did worst compared w
 | scored_0765 | expected | 171 | 32 | 171 | TBD | |
 | scored_0863 | random (small shared) | 30 | 11 | 30 | TBD | |
 | scored_0412 | chosen | 162 | 30 | 162 | TBD | |
-| scored_0322 | chosen | 163 | 30 | 161 | TBD | |
-| scored_0232 | chosen | 150 | 28 | 149 | TBD | |
+| scored_0322 | chosen | 161 | 30 | 161 | TBD | |
+| scored_0232 | chosen | 149 | 28 | 149 | TBD | |
 | scored_0836 | chosen | 172 | 32 | 172 | TBD | |
 | scored_0387 | chosen | 23 | 8 | 23 | TBD | |
