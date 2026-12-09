@@ -1,0 +1,9 @@
+           n      top_family  median_log10_limit  ops_per_target  improved  rate_pct
+cluster                                                                             
+0        222     independent               15.26            6.63        12       5.4
+1        321          shared               16.97            4.61         2       0.6
+2         31            tiny                1.20            2.02         0       0.0
+3        113          shared                7.76            3.25         0       0.0
+4        313  multiplicative               12.86            3.52         5       1.6
+independent, limit ~1e12: 10 of 88 improved; others: 9 of 912
+improved: scored_0023, scored_0048, scored_0232, scored_0234, scored_0248, scored_0322, scored_0363, scored_0412, scored_0526, scored_0538, scored_0666, scored_0712, scored_0726, scored_0734, scored_0737, scored_0765, scored_0797, scored_0836, scored_0856
