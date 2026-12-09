@@ -71,7 +71,7 @@ Choice rule: independent puzzles with a limit of about 10¹² that improved in t
 My first choice was different: the puzzles where our solver did worst compared with similar ones (scored_0714, scored_0185, scored_0140). Comparing with the public notebooks showed that this rule only measured our solver's weaknesses. The public programs for those puzzles are already 135, 125 and 148, so I dropped them.
 
 ## 6. Hand-in table (to be filled during the exam)
-- "Public at 1:00 pm" is goodpjw2008's 124,932 frontier. R0, posted at 1:00 pm, is 124,932, so that version was already public then. Its latest run is stamped 06:08 UTC.
+- R0 is 124,933. goodpjw2008's 124,932 version came out at 06:08 UTC (13:08), just after 1:00 pm. "Public at 1:00 pm" uses its lengths, except where notebooks run before 1:00 pm had a longer program; those rows show a range (171–173 etc.), because the exact 1:00 pm version cannot be downloaded.
 - "Start" is the shortest length in any notebook, including goodpjw2008's run at 06:08 UTC.
 - "Expected" means an independent puzzle with a limit of about 10¹².
 
@@ -81,7 +81,7 @@ My first choice was different: the puzzles where our solver did worst compared w
 | scored_0098 | expected | 175 | 32 | 175 | TBD | |
 | scored_0108 | expected | 173 | 32 | 173 | TBD | |
 | scored_0154 | random (shared) | 145 | 30 | 145 | TBD | |
-| scored_0234 | expected (improved publicly today) | 171 | 32 | 171 | TBD | |
+| scored_0234 | expected (improved publicly today) | 171–173 | 32 | 171 | TBD | |
 | scored_0248 | expected (improved publicly today) | 162 | 31 | 162 | TBD | |
 | scored_0260 | random (multiplicative) | 81 | 32 | 81 | TBD | |
 | scored_0261 | expected | 159 | 30 | 159 | TBD | |
@@ -98,7 +98,7 @@ My first choice was different: the puzzles where our solver did worst compared w
 | scored_0765 | expected | 171 | 32 | 171 | TBD | |
 | scored_0863 | random (small shared) | 30 | 11 | 30 | TBD | |
 | scored_0412 | chosen | 162 | 30 | 162 | TBD | |
-| scored_0322 | chosen | 161 | 30 | 161 | TBD | |
-| scored_0232 | chosen | 149 | 28 | 149 | TBD | |
+| scored_0322 | chosen | 161–163 | 30 | 161 | TBD | |
+| scored_0232 | chosen | 149–150 | 28 | 149 | TBD | |
 | scored_0836 | chosen | 172 | 32 | 172 | TBD | |
 | scored_0387 | chosen | 23 | 8 | 23 | TBD | |

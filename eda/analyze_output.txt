@@ -1,0 +1,79 @@
+family classifier 5-fold accuracy on practice: 0.905 ± 0.043
+feature importance: smooth_mean 0.14, log10_tmin 0.13, near_smooth_mean 0.13, max_start 0.12, log_spread 0.12, close_frac 0.11
+
+predicted family counts (scored):
+family_pred
+shared            295
+independent       244
+multiplicative    224
+mixed             220
+tiny               17
+
+cluster x predicted family:
+family_pred  independent  mixed  multiplicative  shared  tiny
+cluster                                                      
+0                    222      0               0       0     0
+1                      0    143               1     177     0
+2                      0      0              12       3    16
+3                     22     35              18      37     1
+4                      0     42             193      78     0
+
+by predicted family (means):
+                lower_bound  len_baseline  len_solver2  len_best  ops_per_target  gain_base_to_best  gain_s2_to_best
+family_pred                                                                                                         
+independent            28.0         301.0        245.8     240.6             8.4               60.4              5.2
+mixed                  26.5         287.1        206.4     201.5             7.3               85.6              4.9
+multiplicative         27.4         156.2        119.8     117.9             4.3               38.2              1.9
+shared                 27.3         226.4        166.4     161.2             5.7               65.2              5.1
+tiny                    2.9          12.2          7.6       7.6             3.0                4.5              0.0
+
+share of total score: {'independent': 0.331, 'mixed': 0.25, 'multiplicative': 0.149, 'shared': 0.269, 'tiny': 0.001}
+total len_best 177150, total lower bound 26898
+
+Spearman correlation with ops_per_target and with relative gain:
+                  ops_per_target  gain_rel
+n_start                    -0.01     -0.16
+max_start                   0.54     -0.55
+n_targets                   0.26     -0.25
+log10_limit                 0.74      0.02
+log10_tmax                  0.74      0.02
+log10_tmin                  0.92     -0.22
+log_spread                 -0.22      0.28
+close_frac                  0.00      0.33
+smooth_mean                -0.91      0.22
+near_smooth_mean           -0.95      0.18
+start_div_mean             -0.46      0.37
+
+assigned puzzles:
+         id    family_pred  family_conf  cluster  n_start  n_targets  lower_bound  log10_limit  len_baseline  len_solver2  len_best  ops_per_target  ops_pct  gain_s2_to_best  gain_pct
+scored_0040    independent         0.99        0        6         31           31        12.13           263          221       218            7.03     0.63                3      0.49
+scored_0098    independent         1.00        0        2         32           32        12.44           291          232       228            7.12     0.67                4      0.56
+scored_0108    independent         1.00        0        3         32           32        12.37           288          230       228            7.12     0.67                2      0.40
+scored_0154         shared         0.64        1        2         30           30        16.71           293          210       203            6.77     0.59                7      0.77
+scored_0234    independent         0.96        0        4         32           32        12.08           280          229       226            7.06     0.64                3      0.49
+scored_0248    independent         1.00        0        6         31           31        12.47           267          219       219            7.06     0.64                0      0.13
+scored_0260 multiplicative         0.96        4        3         32           32        11.29           136          112       110            3.44     0.05                2      0.40
+scored_0261    independent         1.00        0        6         30           30        12.08           252          211       208            6.93     0.61                3      0.49
+scored_0315    independent         1.00        0        6         32           32        15.52           332          284       280            8.75     0.82                4      0.56
+scored_0323         shared         0.76        1        3         32           32        16.17           256          205       205            6.41     0.55                0      0.13
+scored_0410    independent         1.00        0        1         31           31        12.37           296          229       222            7.16     0.69                7      0.77
+scored_0434 multiplicative         0.99        4        3         29           29        13.10           175          134       133            4.59     0.22                1      0.31
+scored_0489         shared         0.41        4        5         29           29        12.51           249          184       180            6.21     0.51                4      0.56
+scored_0503 multiplicative         0.98        4        3         28           28        10.74           121          105       102            3.64     0.08                3      0.49
+scored_0544    independent         1.00        0        3         30           30        12.48           271          218       213            7.10     0.67                5      0.64
+scored_0576    independent         1.00        0        4         28           28        12.56           252          204       200            7.14     0.68                4      0.56
+scored_0585    independent         0.99        0        4         31           31        12.16           272          221       218            7.03     0.63                3      0.49
+scored_0713 multiplicative         0.96        4        4         30           30        10.73           171          127       126            4.20     0.16                1      0.31
+scored_0765    independent         0.99        0        2         32           32        12.41           291          230       227            7.09     0.66                3      0.49
+scored_0863         shared         0.56        3        2         11           11         8.17            55           42        42            3.82     0.10                0      0.13
+
+assigned vs all, family mix:
+                 all  assigned
+family_pred                   
+shared          0.30       0.2
+independent     0.24       0.6
+multiplicative  0.22       0.2
+mixed           0.22       NaN
+tiny            0.02       NaN
+
+wrote eda/scored_annotated.csv, eda/families.png
