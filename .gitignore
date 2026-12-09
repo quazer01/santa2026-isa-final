@@ -1,0 +1,12 @@
+# competition data and other people's outputs are not redistributed
+data/
+public/
+public_src/
+*.csv
+!eda/*.csv
+!setopt/*.csv
+*.class
+HANDIN.md
+setopt/test.csv
+setopt/one.txt
+setopt/four.txt

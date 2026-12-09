@@ -1,0 +1,28 @@
+scored_0098 NOSCHED
+scored_0098 start 175 best 175  | try 1 closureFail 0 schedFail 1 ok 0 plateau 0 noCand 0
+scored_0248 start 162 best 162  | try 53 closureFail 0 schedFail 10 ok 43 plateau 42 noCand 11400
+scored_0108 start 173 best 173  | try 41 closureFail 0 schedFail 0 ok 41 plateau 40 noCand 11788
+scored_0260 start 81 best 81  | try 182 closureFail 0 schedFail 0 ok 182 plateau 181 noCand 38379
+scored_0261 start 159 best 159  | try 49 closureFail 0 schedFail 4 ok 45 plateau 44 noCand 13511
+scored_0434 start 96 best 96  | try 110 closureFail 0 schedFail 0 ok 110 plateau 109 noCand 26253
+scored_0410 start 170 best 170  | try 42 closureFail 0 schedFail 0 ok 42 plateau 41 noCand 12724
+scored_0323 start 115 best 115  | try 51 closureFail 0 schedFail 0 ok 51 plateau 50 noCand 12951
+scored_0154 start 145 best 145  | try 54 closureFail 0 schedFail 0 ok 54 plateau 53 noCand 14669
+scored_0234 start 171 best 171  | try 42 closureFail 0 schedFail 2 ok 40 plateau 39 noCand 13825
+scored_0040 start 164 best 164  | try 48 closureFail 0 schedFail 7 ok 41 plateau 40 noCand 13968
+scored_0315 start 209 best 209  | try 24 closureFail 0 schedFail 0 ok 24 plateau 23 noCand 8142
+scored_0836 NOSCHED
+scored_0836 start 172 best 172  | try 1 closureFail 0 schedFail 1 ok 0 plateau 0 noCand 0
+scored_0489 start 132 best 132  | try 55 closureFail 0 schedFail 0 ok 55 plateau 54 noCand 14272
+scored_0503 start 76 best 76  | try 233 closureFail 0 schedFail 0 ok 233 plateau 232 noCand 35712
+scored_0713 start 90 best 90  | try 140 closureFail 0 schedFail 0 ok 140 plateau 139 noCand 27281
+scored_0576 start 153 best 153  | try 52 closureFail 0 schedFail 0 ok 52 plateau 51 noCand 15931
+scored_0232 start 149 best 149  | try 59 closureFail 0 schedFail 0 ok 59 plateau 58 noCand 16016
+scored_0863 start 30 best 30  | try 1889 closureFail 0 schedFail 0 ok 1889 plateau 1888 noCand 367590
+scored_0544 start 162 best 162  | try 51 closureFail 0 schedFail 0 ok 51 plateau 50 noCand 17130
+scored_0585 start 166 best 166  | try 49 closureFail 0 schedFail 0 ok 49 plateau 48 noCand 16228
+scored_0322 start 161 best 161  | try 50 closureFail 0 schedFail 0 ok 50 plateau 49 noCand 15757
+scored_0412 start 162 best 162  | try 58 closureFail 0 schedFail 0 ok 58 plateau 57 noCand 16224
+scored_0765 start 171 best 171  | try 54 closureFail 0 schedFail 12 ok 42 plateau 41 noCand 15338
+scored_0387 start 23 best 23  | try 3249 closureFail 0 schedFail 0 ok 3249 plateau 3248 noCand 798802
+improved 0
